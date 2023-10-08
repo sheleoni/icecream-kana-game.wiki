@@ -1,0 +1,2 @@
+- The temporal development of the project: planning, coding, occasional Figma sketches
+- marking issues and points worth noting
